@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adilmahmudsaad.github.io/sitemap.xml
